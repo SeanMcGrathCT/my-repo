@@ -1,0 +1,13 @@
+{
+  "id": "test-calculator-behaviour",
+  "title": "Test calculator behaviour",
+  "description": "Open index.html in a browser (or use a headless tool) and manually verify: basic arithmetic (2+3=5, 10/2=5), chained ops (1+2+3=6), decimal inputs (0.1+0.2), clear resets display, divide-by-zero shows 'Error', no JS console errors on any interaction. Document any bugs found.",
+  "dependencies": [
+    "style-calculator-css",
+    "implement-calculator-logic"
+  ],
+  "state": "unresolved",
+  "role": "wasp",
+  "created_at": "2026-02-24T22:32:37.317378Z",
+  "updated_at": "2026-02-24T22:32:37.318287Z"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "test-calculator",
+  "title": "Test calculator behaviour",
+  "description": "Open index.html in a browser and verify: basic arithmetic (2+3=5, 10/4=2.5), chained operations, decimal input, clear resets display, division by zero shows an error message, no JS console errors.",
+  "dependencies": [
+    "style-calculator-ui",
+    "implement-calculator-logic"
+  ],
+  "state": "unresolved",
+  "role": "wasp",
+  "created_at": "2026-02-24T22:40:29.044227Z",
+  "updated_at": "2026-02-24T22:40:29.044833Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "implement-js-logic",
+  "title": "Implement calculator logic in JavaScript",
+  "description": "Create calculator.js and link it in index.html. Implement: digit input, operator selection (+, -, *, /), chained calculations, equals evaluation, clear/reset, and decimal point handling. Update the display on every interaction. Handle edge cases like division by zero and multiple decimal points.",
+  "dependencies": [
+    "build-html-structure"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:15:31.216643Z",
+  "updated_at": "2026-02-24T22:15:31.217116Z"
+}

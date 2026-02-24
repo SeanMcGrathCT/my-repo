@@ -1,0 +1,12 @@
+{
+  "id": "style-calculator-ui",
+  "title": "Style the calculator UI",
+  "description": "Add CSS (inline \u003cstyle\u003e or calculator.css) to make the calculator look clean and usable: grid layout for buttons, distinct colours for operators vs digits, readable display font, hover/active states.",
+  "dependencies": [
+    "scaffold-html-structure"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:40:29.044227Z",
+  "updated_at": "2026-02-24T22:40:29.044557Z"
+}

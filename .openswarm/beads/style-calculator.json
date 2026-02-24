@@ -1,0 +1,12 @@
+{
+  "id": "style-calculator",
+  "title": "Style the calculator",
+  "description": "Create styles.css and link it in index.html. Style the calculator to look like a real pocket calculator: centered layout, grid for buttons, distinct colours for operators vs digits vs equals, readable display font, hover/active states for buttons. Must be visually clean on desktop.",
+  "dependencies": [
+    "scaffold-html"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:11:14.161137Z",
+  "updated_at": "2026-02-24T22:11:14.161441Z"
+}

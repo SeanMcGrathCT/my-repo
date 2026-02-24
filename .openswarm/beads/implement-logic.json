@@ -1,0 +1,12 @@
+{
+  "id": "implement-logic",
+  "title": "Implement calculator logic",
+  "description": "Create calculator.js and link it in index.html. Wire up all button clicks: build an expression string shown in the display, evaluate it with a safe eval approach (or manual parser) when = is pressed, handle C to clear, prevent invalid input sequences (e.g. double operators). Cover: chained operations, decimal numbers, negative results.",
+  "dependencies": [
+    "scaffold-html"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:11:14.161137Z",
+  "updated_at": "2026-02-24T22:11:14.16159Z"
+}

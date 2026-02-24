@@ -1,0 +1,11 @@
+{
+  "id": "oauth-flow-implementation",
+  "title": "Implement OAuth authorization flow",
+  "description": "Build OAuth 2.0 authorization code flow: generate authorization URL with state parameter, handle callback endpoint, exchange authorization code for access token, validate state to prevent CSRF. Use standard OAuth library for the language.",
+  "dependencies": [
+    "oauth-config-schema"
+  ],
+  "state": "unresolved",
+  "created_at": "2026-02-24T12:04:52.343492Z",
+  "updated_at": "2026-02-24T12:04:52.343746Z"
+}

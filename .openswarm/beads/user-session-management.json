@@ -1,0 +1,11 @@
+{
+  "id": "user-session-management",
+  "title": "Add user session and token storage",
+  "description": "Implement secure session management: store access tokens (and refresh tokens if applicable), create middleware to verify authenticated requests, add logout functionality to clear sessions.",
+  "dependencies": [
+    "oauth-flow-implementation"
+  ],
+  "state": "unresolved",
+  "created_at": "2026-02-24T12:04:52.343492Z",
+  "updated_at": "2026-02-24T12:04:52.343878Z"
+}

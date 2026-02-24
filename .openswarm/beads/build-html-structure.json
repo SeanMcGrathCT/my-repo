@@ -1,0 +1,12 @@
+{
+  "id": "build-html-structure",
+  "title": "Build HTML skeleton",
+  "description": "Create index.html with the full calculator DOM structure: a display div, a button grid section with all digit/operator/action buttons. Follow the layout spec from 'design-layout'. No styling or logic yet — pure semantic HTML.",
+  "dependencies": [
+    "design-layout"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:15:31.216643Z",
+  "updated_at": "2026-02-24T22:15:31.216868Z"
+}

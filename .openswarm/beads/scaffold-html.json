@@ -1,0 +1,10 @@
+{
+  "id": "scaffold-html",
+  "title": "Create HTML structure",
+  "description": "Create index.html with the calculator shell: a display area (input or div showing the current expression/result) and a button grid for digits 0-9, operators (+, -, *, /), decimal point, equals, and clear (C). Use semantic HTML and add id/class attributes that JS and CSS will hook into. No logic or styling yet.",
+  "dependencies": [],
+  "state": "in-progress",
+  "role": "drone",
+  "created_at": "2026-02-24T22:11:14.161137Z",
+  "updated_at": "2026-02-24T22:11:17.264302Z"
+}

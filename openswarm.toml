@@ -1,0 +1,56 @@
+[project]
+  repo = ""
+  max_workers = 4
+  max_concurrent_cost_usd_per_hour = 5.0
+  sentry_cmd = "make test"
+
+[models]
+  [models.budget]
+    provider = "opencode"
+    model = "minimax-m2.5-free"
+  [models.frontier]
+    provider = "github-copilot"
+    model = "claude-sonnet-4.6"
+  [models.local]
+    provider = "opencode"
+    model = "big-pickle"
+  [models.mid]
+    provider = "openai"
+    model = "gpt-4o"
+
+[agents]
+  [agents.chronicler]
+    model_tier = "frontier"
+    max_steps = 50
+    nudge_interval_sec = 0
+  [agents.coordinator]
+    model_tier = "frontier"
+    max_steps = 50
+    nudge_interval_sec = 0
+  [agents.merge-guard]
+    model_tier = "mid"
+    max_steps = 0
+    nudge_interval_sec = 0
+  [agents.reviewer]
+    model_tier = "budget"
+    max_steps = 0
+    nudge_interval_sec = 0
+  [agents.worker]
+    model_tier = "mid"
+    max_steps = 100
+    nudge_interval_sec = 0
+
+[roles]
+  [roles.drone]
+    model_tier = "mid"
+    system_prompt = "You are a Swarm Drone. Your role is standard implementation and coding tasks."
+  [roles.scout]
+    model_tier = "frontier"
+    system_prompt = "You are a Swarm Scout. Your role is to research, explore APIs, and write specifications. Do not focus on full implementation."
+  [roles.wasp]
+    model_tier = "budget"
+    system_prompt = "You are a Swarm Wasp. Your role is testing, breaking things, and finding edge cases."
+
+[routing]
+  frontier_keywords = ["architecture", "security", "migration", "refactor"]
+  budget_keywords = ["docs", "readme", "typo", "format", "lint"]

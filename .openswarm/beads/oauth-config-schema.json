@@ -1,0 +1,9 @@
+{
+  "id": "oauth-config-schema",
+  "title": "Define OAuth configuration schema",
+  "description": "Create configuration structs/models for OAuth providers (client ID, client secret, redirect URI, scopes). Add environment variable loading and validation. Document supported providers (Google, GitHub, etc.).",
+  "dependencies": [],
+  "state": "in-progress",
+  "created_at": "2026-02-24T12:04:52.343492Z",
+  "updated_at": "2026-02-24T12:05:02.16891Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "implement-calculator-logic",
+  "title": "Implement calculator logic",
+  "description": "Add JavaScript (inline \u003cscript\u003e or calculator.js) to handle button clicks: build up an expression string in the display, evaluate on '=' press using a safe parser (avoid raw eval where possible), handle AC/clear, and guard against malformed input.",
+  "dependencies": [
+    "scaffold-html-structure"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:40:29.044227Z",
+  "updated_at": "2026-02-24T22:40:29.044693Z"
+}

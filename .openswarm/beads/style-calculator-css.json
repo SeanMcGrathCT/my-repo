@@ -1,0 +1,12 @@
+{
+  "id": "style-calculator-css",
+  "title": "Style the calculator with CSS",
+  "description": "Add style.css (linked from index.html). Style the calculator as a centered card with a dark display and a responsive button grid using CSS Grid. Buttons should have hover/active states. Operators should be visually distinct (e.g. accent color). Make it look polished on desktop viewport.",
+  "dependencies": [
+    "scaffold-html-structure"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:32:37.317378Z",
+  "updated_at": "2026-02-24T22:32:37.317926Z"
+}

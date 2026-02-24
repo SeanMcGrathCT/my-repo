@@ -1,0 +1,10 @@
+{
+  "id": "scaffold-html-structure",
+  "title": "Scaffold HTML structure",
+  "description": "Create index.html with the calculator's semantic markup: a display area (input/output div) and a button grid covering digits 0–9, operators (+, -, *, /), decimal point, equals, and clear (AC). No styling yet.",
+  "dependencies": [],
+  "state": "in-progress",
+  "role": "drone",
+  "created_at": "2026-02-24T22:40:29.044227Z",
+  "updated_at": "2026-02-24T22:40:37.008957Z"
+}

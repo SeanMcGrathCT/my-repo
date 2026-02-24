@@ -1,0 +1,12 @@
+{
+  "id": "add-css-styling",
+  "title": "Style the calculator with CSS",
+  "description": "Create styles.css and link it in index.html. Style the calculator container, display screen, and button grid using CSS Grid or Flexbox. Apply distinct styles for digit buttons, operator buttons, equals, and clear. Make it visually clean and responsive.",
+  "dependencies": [
+    "build-html-structure"
+  ],
+  "state": "unresolved",
+  "role": "drone",
+  "created_at": "2026-02-24T22:15:31.216643Z",
+  "updated_at": "2026-02-24T22:15:31.216989Z"
+}

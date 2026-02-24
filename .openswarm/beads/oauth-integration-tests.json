@@ -1,0 +1,11 @@
+{
+  "id": "oauth-integration-tests",
+  "title": "Write OAuth integration tests",
+  "description": "Create tests for OAuth flow: mock provider responses, test successful authentication, test error cases (invalid state, token exchange failures), test session persistence and middleware protection.",
+  "dependencies": [
+    "user-session-management"
+  ],
+  "state": "unresolved",
+  "created_at": "2026-02-24T12:04:52.343492Z",
+  "updated_at": "2026-02-24T12:04:52.343977Z"
+}

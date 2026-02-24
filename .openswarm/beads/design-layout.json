@@ -1,0 +1,10 @@
+{
+  "id": "design-layout",
+  "title": "Design calculator layout \u0026 structure",
+  "description": "Create a wireframe/spec for the calculator: define the button grid (digits 0-9, operators +/-/*/÷, equals, clear, decimal), the display area, and overall layout. Document the HTML element structure and CSS class naming conventions to be used by downstream tasks.",
+  "dependencies": [],
+  "state": "in-progress",
+  "role": "scout",
+  "created_at": "2026-02-24T22:15:31.216643Z",
+  "updated_at": "2026-02-24T22:15:35.333149Z"
+}
