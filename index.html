@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        #calculator { max-width: 400px; margin: 50px auto; }
+        #display { height: 50px; text-align: right; padding: 10px; background: #e0e0e0; font-size: 2em; }
+        .button-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+        button { padding: 20px; font-size: 1.5em; cursor: pointer; }
+        .operator { background-color: #ffcc00; }
+    </style>
+</head>
+<body>
+    <div id="calculator">
+        <div id="display"></div>
+        <div class="button-grid">
+            <button class="digit" id="digit-7">7</button>
+            <button class="digit" id="digit-8">8</button>
+            <button class="digit" id="digit-9">9</button>
+            <button class="operator" id="operator-divide">/</button>
+
+            <button class="digit" id="digit-4">4</button>
+            <button class="digit" id="digit-5">5</button>
+            <button class="digit" id="digit-6">6</button>
+            <button class="operator" id="operator-multiply">*</button>
+
+            <button class="digit" id="digit-1">1</button>
+            <button class="digit" id="digit-2">2</button>
+            <button class="digit" id="digit-3">3</button>
+            <button class="operator" id="operator-subtract">-</button>
+
+            <button class="digit" id="digit-0">0</button>
+            <button class="decimal" id="decimal-point">.</button>
+            <button id="equals">=</button>
+            <button class="operator" id="operator-add">+</button>
+
+            <button id="clear">C</button>
+        </div>
+    </div>
+</body>
+</html>
